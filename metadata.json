@@ -1,0 +1,8 @@
+{
+  "name": "JD TELECOM - GOLD FIBRA",
+  "description": "Sistema completo de gestão de vendas e instalações de internet com painel administrativo, vendedor e técnico.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
